@@ -85,3 +85,5 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 General notes
 
 ## RELATED LINKS
+
+[Get-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaFolder)

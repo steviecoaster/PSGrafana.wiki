@@ -1,16 +1,23 @@
 # Nav
 
 - [Home](https://github.com/steviecoaster/PSGrafana/wiki)
-- [Get-GrafanaAlert](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaAlert)
-- [Get-GrafanaApiKey](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaApiKey)
-- [Get-GrafanaConfig](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaConfig)
-- [Get-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaDashboard)
-- [Get-GrafanaDatasource](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaDatasource)
-- [Get-GrafanaServerHealth](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaServerHealth)
-- [Get-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaFolder)
-- [New-GrafanaApiKey](https://github.com/steviecoaster/PSGrafana/wiki/New-GrafanaApiKey)
-- [New-GrafanaSnapshot](https://github.com/steviecoaster/PSGrafana/wiki/New-GrafanaSnapshot)
-- [New-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/New-GrafanaFolder)
-- [Remove-GrafanaApiKey](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaApiKey)
-- [Remove-GrafanaDatasource](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaDatasource)
+
+- Configuration
+  - [Get-GrafanaConfig](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaConfig)
+  - [Set-GrafanaConfig](https://github.com/steviecoaster/PSGrafana/wiki/Set-GrafanaConfig)
+- API Keys
+  - [Get-GrafanaApiKey](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaApiKey)
+  - [New-GrafanaApiKey](https://github.com/steviecoaster/PSGrafana/wiki/New-GrafanaApiKey)
+  - [Remove-GrafanaApiKey](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaApiKey)
+- Folders
+  - [Set-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/Set-GrafanaFolder)
+  - [New-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/New-GrafanaFolder)
+  - [Get-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaFolder)
+- Other
+  - [Get-GrafanaAlert](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaAlert)
+  - [Get-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaDashboard)
+  - [Get-GrafanaDatasource](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaDatasource)
+  - [Get-GrafanaServerHealth](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaServerHealth)
+  - [New-GrafanaSnapshot](https://github.com/steviecoaster/PSGrafana/wiki/New-GrafanaSnapshot)
+  - [Remove-GrafanaDatasource](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaDatasource)
 
