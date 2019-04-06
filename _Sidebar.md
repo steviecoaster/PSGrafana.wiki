@@ -13,6 +13,7 @@
   - [Set-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/Set-GrafanaFolder)
   - [New-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/New-GrafanaFolder)
   - [Get-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaFolder)
+  - [Remove-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaFolder)
 - Other
   - [Get-GrafanaAlert](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaAlert)
   - [Get-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaDashboard)
