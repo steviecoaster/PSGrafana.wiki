@@ -1,5 +1,6 @@
-
+<p align=="center">
 <img src="https://github.com/steviecoaster/PSGrafana/wiki/Assets/PSGrafana.png" height=120 width=100>
+</p>
 
 # Welcome to the PSGrafana wiki!
 

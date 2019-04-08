@@ -96,4 +96,4 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## RELATED LINKS
 
-[Get-GrafanaSnapshot](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaSnapshot)
+[Get-GrafanaSnapshot](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaSnapshot), [Remove-GrafanaSnapshot](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaSnapshot)

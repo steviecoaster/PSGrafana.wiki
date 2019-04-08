@@ -20,6 +20,7 @@
 - Snapshots
   - [New-GrafanaSnapshot](https://github.com/steviecoaster/PSGrafana/wiki/New-GrafanaSnapshot)
   - [Get-GrafanaSnapshot](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaSnapshot)
+  - [Remove-GrafanaSnapshot](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaSnapshot)
 - Other
   - [Get-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaDashboard)
   - [Get-GrafanaDatasource](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaDatasource)
