@@ -8,11 +8,12 @@ schema: 2.0.0
 # New-GrafanaSnapshot
 
 ## SYNOPSIS
+
 Take a snapshot of a dashboard in Grafana
 
 ## SYNTAX
 
-```
+```powershell
 New-GrafanaSnapshot [-DashboardTitle] <String> [-SnapshotName] <String> [[-Expires] <Int32>]
  [<CommonParameters>]
 ```
@@ -22,6 +23,7 @@ New-GrafanaSnapshot [-DashboardTitle] <String> [-SnapshotName] <String> [[-Expir
 ## EXAMPLES
 
 ### Example 1
+
 ```powershell
 PS C:\> New-GrafanaSnapshot -DashboardTitle WebHosts -SnapshotName WebSnap -Expires 0
 ```
@@ -31,6 +33,7 @@ Create a new snapshot of WebHosts with the name WebSnap that never expires
 ## PARAMETERS
 
 ### -DashboardTitle
+
 Title of the dashboard you wish to snapshot
 
 ```yaml
@@ -46,6 +49,7 @@ Accept wildcard characters: False
 ```
 
 ### -Expires
+
 Time (in seconds) the snapshot stays alive. Set to 0 to never expire.
 
 ```yaml
@@ -61,6 +65,7 @@ Accept wildcard characters: False
 ```
 
 ### -SnapshotName
+
 Name of the snapshot you are creating
 
 ```yaml
@@ -76,14 +81,19 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
+
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
 ### None
+
 ## OUTPUTS
 
 ### System.Object
+
 ## NOTES
 
 ## RELATED LINKS
+
+[Get-GrafanaSnapshot](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaSnapshot)
