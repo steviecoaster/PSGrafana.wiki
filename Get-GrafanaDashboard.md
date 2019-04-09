@@ -132,4 +132,4 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## RELATED LINKS
 
-[Remove-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaDashboard)
+[Remove-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaDashboard), [Set-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Set-GrafanaDashboard)

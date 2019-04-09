@@ -15,6 +15,7 @@
 - Dashboards
   - [Get-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaDashboard)
   - [Remove-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaDashboard)
+  - [Set-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Set-GrafanaDashboard)
   - [New-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/New-GrafanaDashboard)
 - Folders
   - [Set-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/Set-GrafanaFolder)
