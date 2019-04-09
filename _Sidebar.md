@@ -5,6 +5,8 @@
 - Configuration
   - [Get-GrafanaConfig](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaConfig)
   - [Set-GrafanaConfig](https://github.com/steviecoaster/PSGrafana/wiki/Set-GrafanaConfig)
+- Admin
+  - [Get-GrafanaServerSettings](htps://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaServerSettings)
 - API Keys
   - [Get-GrafanaApiKey](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaApiKey)
   - [New-GrafanaApiKey](https://github.com/steviecoaster/PSGrafana/wiki/New-GrafanaApiKey)
