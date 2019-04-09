@@ -8,6 +8,7 @@ schema: 2.0.0
 # Get-GrafanaDashboard
 
 ## SYNOPSIS
+
 Returns an object with details about a Grafana dashboard
 
 ## SYNTAX
@@ -55,6 +56,7 @@ Get-GrafanaDashboard -Name 'Smiley' -IncudeMetadata
 ## PARAMETERS
 
 ### -Name
+
 Search the Grafana instance for dashboards by friendly name
 
 ```yaml
@@ -70,6 +72,7 @@ Accept wildcard characters: False
 ```
 
 ### -Uuid
+
 Search the Grafana instance for dashboards by UID
 
 ```yaml
@@ -85,6 +88,7 @@ Accept wildcard characters: False
 ```
 
 ### -Tag
+
 Search the Grafana instance for dashboards by Tag
 
 ```yaml
@@ -100,6 +104,7 @@ Accept wildcard characters: False
 ```
 
 ### -IncludeMetadata
+
 Include extra metadata about the dashboard.
 Excluded by default.
 
@@ -116,6 +121,7 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
+
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
@@ -125,3 +131,5 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+[Remove-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaDashboard)

@@ -12,6 +12,9 @@
 - Alerts
   - [Suspend-GrafanaAlert](https://github.com/steviecoaster/PSGrafana/wiki/Suspend-GrafanaAlert)
   - [Get-GrafanaAlert](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaAlert)
+- Dashboards
+  - [Get-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaDashboard)
+  - [Remove-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaDashboard)
 - Folders
   - [Set-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/Set-GrafanaFolder)
   - [New-GrafanaFolder](https://github.com/steviecoaster/PSGrafana/wiki/New-GrafanaFolder)
@@ -22,7 +25,6 @@
   - [Get-GrafanaSnapshot](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaSnapshot)
   - [Remove-GrafanaSnapshot](https://github.com/steviecoaster/PSGrafana/wiki/Remove-GrafanaSnapshot)
 - Other
-  - [Get-GrafanaDashboard](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaDashboard)
   - [Get-GrafanaDatasource](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaDatasource)
   - [Get-GrafanaServerHealth](https://github.com/steviecoaster/PSGrafana/wiki/Get-GrafanaServerHealth)
   - [New-GrafanaSnapshot](https://github.com/steviecoaster/PSGrafana/wiki/New-GrafanaSnapshot)
